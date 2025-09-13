@@ -1,0 +1,19 @@
+{
+  "name": "Java 17 + Maven",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": { "version": "17" },
+    "ghcr.io/devcontainers/features/maven:1": { "version": "3.9" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-maven",
+        "redhat.java",
+        "eamodio.gitlens"
+      ]
+    }
+  },
+  "postCreateCommand": "mvn -v",
+  "forwardPorts": [8080]
+}
